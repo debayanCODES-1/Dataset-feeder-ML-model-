@@ -1,0 +1,15 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+instructor==1.2.3
+google-generativeai==0.3.0
+pdfplumber==0.10.3
+marker-pdf==0.3.0
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+pgvector==0.2.4
+alembic==1.13.0
+python-dotenv==1.0.0
+aiofiles==23.2.1
+httpx==0.25.2
