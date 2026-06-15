@@ -70,7 +70,7 @@ async def process_pdf(
     )
 
 
-@router.upload("/upload-pdf", response_model=PDFProcessingResponse)
+@router.post("/upload-pdf", response_model=PDFProcessingResponse)
 async def upload_and_process_pdf(
     file: UploadFile = File(...),
     background_tasks: BackgroundTasks = None,
